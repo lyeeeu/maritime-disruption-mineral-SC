@@ -1,0 +1,74 @@
+fid,chokepoint,gate_order,node_id
+1,Suez Canal,1,maritime1606
+2,Panama Canal,1,maritime7249
+3,Strait of Hormuz,1,maritime243
+5,Bosporus Strait,1,maritime12
+6,Bohai Strait,1,maritime4127
+7,Bohai Strait,3,maritime4125
+10,Gibraltar Strait,1,maritime85
+11,Gibraltar Strait,2,maritime86
+12,Torres Strait,1,maritime3348
+13,Torres Strait,2,maritime3529
+14,Bab el-Mandeb Strait,1,maritime130
+15,Bab el-Mandeb Strait,2,maritime374
+16,Yucatan Channel,1,maritime6223
+17,Yucatan Channel,2,maritime490
+18,Windward Passage,1,maritime4603
+19,Windward Passage,2,maritime491
+20,Tsugaru Strait,1,maritime3660
+21,Taiwan Strait,1,maritime16
+22,Sunda Strait,1,maritime3476
+23,Sunda Strait,2,maritime322
+24,Ombai Strait,1,maritime3404
+25,Mona Passage,1,maritime375
+26,Mona Passage,4,maritime6093
+27,Malacca Strait,1,maritime224
+28,Malacca Strait,2,maritime3400
+29,Malacca Strait,3,maritime3425
+30,Makassar Strait,1,maritime3460
+31,Luzon Strait,1,maritime18
+32,Luzon Strait,2,maritime3514
+33,Lombok Strait,1,maritime3452
+34,Korea Strait,1,maritime4106
+35,Korea Strait,2,maritime3629
+36,Korea Strait,3,maritime4110
+37,Dover Strait,1,maritime2205
+38,Dover Strait,2,maritime89
+39,Dover Strait,3,maritime2212
+40,Cape of Good Hope,1,maritime123
+41,Suez Canal,1,maritime2927
+42,Panama Canal,1,maritime7515
+43,Strait of Hormuz,1,maritime3024
+45,Bosporus Strait,1,maritime4338
+46,Bohai Strait,2,maritime4129
+47,Bohai Strait,3,maritime12337
+49,Gibraltar Strait,1,maritime613
+50,Torres Strait,1,maritime3532
+51,Bab el-Mandeb Strait,1,maritime373
+52,Yucatan Channel,1,maritime6093
+53,Yucatan Channel,2,maritime352
+54,Yucatan Channel,3,maritime4022
+55,Yucatan Channel,4,maritime4027
+56,Yucatan Channel,5,maritime661
+57,Yucatan Channel,6,maritime658
+58,Windward Passage,1,maritime6093
+59,Windward Passage,2,maritime3942
+60,Windward Passage,3,maritime310
+61,Tsugaru Strait,1,maritime3637
+62,Taiwan Strait,1,maritime3487
+63,Taiwan Strait,2,maritime3483
+64,Sunda Strait,2,maritime323
+65,Ombai Strait,1,maritime3868
+66,Mona Passage,1,maritime457
+67,Mona Passage,2,maritime4008
+68,Mona Passage,3,maritime378
+69,Mona Passage,4,maritime8667
+70,Malacca Strait,1,maritime248
+71,Makassar Strait,1,maritime3457
+72,Luzon Strait,1,maritime19
+73,Luzon Strait,2,maritime3519
+74,Lombok Strait,1,maritime3856
+75,Korea Strait,2,maritime3627
+76,Korea Strait,3,maritime3622
+77,Dover Strait,1,maritime2203
+78,Cape of Good Hope,1,maritime968
